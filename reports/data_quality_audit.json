@@ -1,0 +1,43 @@
+{
+  "raw_shape": [
+    7043,
+    21
+  ],
+  "clean_shape": [
+    7043,
+    21
+  ],
+  "duplicate_customer_ids": 0,
+  "exact_duplicate_rows": 0,
+  "total_charges_blank_count": 11,
+  "blank_total_charges_tenure_values": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "redundant_no_internet_service_counts": {
+    "OnlineSecurity": 1526,
+    "OnlineBackup": 1526,
+    "DeviceProtection": 1526,
+    "TechSupport": 1526,
+    "StreamingTV": 1526,
+    "StreamingMovies": 1526
+  },
+  "redundant_no_phone_service_count": 682,
+  "missing_values_after_cleaning": {},
+  "total_missing_after_cleaning": 0,
+  "target_distribution": {
+    "retained_0": 5174,
+    "churned_1": 1869,
+    "churn_rate_pct": 26.54,
+    "imbalance_ratio_neg_to_pos": 2.77
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "total_customers": 7043,
+  "retained_count": 5174,
+  "churned_count": 1869,
+  "churn_rate_pct": 26.54,
+  "imbalance_ratio": 2.77,
+  "numerical_summary": {
+    "tenure": {
+      "overall_mean": 32.37,
+      "overall_median": 29.0,
+      "retained_mean": 37.57,
+      "retained_median": 38.0,
+      "churned_mean": 17.98,
+      "churned_median": 10.0
+    },
+    "MonthlyCharges": {
+      "overall_mean": 64.76,
+      "overall_median": 70.35,
+      "retained_mean": 61.27,
+      "retained_median": 64.43,
+      "churned_mean": 74.44,
+      "churned_median": 79.65
+    },
+    "TotalCharges": {
+      "overall_mean": 2279.73,
+      "overall_median": 1394.55,
+      "retained_mean": 2549.91,
+      "retained_median": 1679.53,
+      "churned_mean": 1531.8,
+      "churned_median": 703.55
+    }
+  },
+  "categorical_churn_rates_pct": {
+    "Contract": {
+      "Two year": 2.83,
+      "One year": 11.27,
+      "Month-to-month": 42.71
+    },
+    "InternetService": {
+      "No": 7.4,
+      "DSL": 18.96,
+      "Fiber optic": 41.89
+    },
+    "PaymentMethod": {
+      "Credit card (automatic)": 15.24,
+      "Bank transfer (automatic)": 16.71,
+      "Mailed check": 19.11,
+      "Electronic check": 45.29
+    },
+    "OnlineSecurity": {
+      "Yes": 14.61,
+      "No": 31.33
+    },
+    "TechSupport": {
+      "Yes": 15.17,
+      "No": 31.19
+    },
+    "SeniorCitizen": {
+      "No": 23.61,
+      "Yes": 41.68
+    }
+  },
+  "top_correlations_with_churn": {
+    "tenure": -0.3522,
+    "cost_per_service": 0.3129,
+    "is_early_tenure": 0.3085,
+    "is_autopay": -0.2099,
+    "TotalCharges": -0.1983,
+    "MonthlyCharges": 0.1934,
+    "avg_monthly_spend": 0.1925,
+    "protection_services": -0.1731,
+    "streaming_services": 0.0712,
+    "total_services": -0.0673,
+    "charge_delta": 0.0022
+  },
+  "early_tenure_churn_rate_pct": 52.94,
+  "established_tenure_churn_rate_pct": 19.51,
+  "autopay_churn_rate_pct": 15.98,
+  "manual_pay_churn_rate_pct": 34.67
+}
