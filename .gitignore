@@ -1,0 +1,29 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local MLflow runtime store (regenerated locally via `python run_pipeline.py`).
+# Portable 26-run experiment history is version-controlled in reports/mlflow_experiment_history.csv.
+mlflow.db
+mlruns/
+*.db
+*.sqlite
+*.sqlite3
+
+# Keep data/, models/, reports/, docs/, notebooks/, presentation/, and infographic/
+# tracked because DEPI capstone deliverables explicitly require uploading code,
+# trained models, evaluation visualizations, and portable MLflow experiment history to GitHub.
