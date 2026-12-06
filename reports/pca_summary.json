@@ -1,0 +1,7 @@
+{
+  "total_preprocessed_dimensions": 34,
+  "components_for_90pct_variance": 13,
+  "components_for_95pct_variance": 17,
+  "pc1_explained_variance_pct": 38.64,
+  "pc2_explained_variance_pct": 15.05
+}
