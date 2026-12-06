@@ -1,0 +1,21 @@
+{
+  "champion_model": "Decision Tree",
+  "champion_metrics": {
+    "test_precision": 0.5264,
+    "test_recall": 0.7995,
+    "test_f1": 0.6348,
+    "test_accuracy": 0.7559,
+    "test_roc_auc": 0.8346,
+    "cv_f1_mean": 0.6212,
+    "f1_overfit_gap": 0.0173
+  },
+  "champion_best_params": {
+    "clf__class_weight": "balanced",
+    "clf__max_depth": 8,
+    "clf__min_samples_leaf": 50,
+    "sampler": "passthrough"
+  },
+  "train_rows": 5634,
+  "test_rows": 1409,
+  "total_mlflow_runs": 26
+}
